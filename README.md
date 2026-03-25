@@ -1,4 +1,4 @@
-# 🍎 Fruit Image Classification using SVM
+#  Fruit Image Classification using SVM
 
 ![Python](https://img.shields.io/badge/Python-3.x-blue?logo=python&logoColor=white)
 ![Scikit-learn](https://img.shields.io/badge/Scikit--learn-ML-orange?logo=scikit-learn&logoColor=white)
@@ -10,7 +10,7 @@ A machine learning project that classifies fruit images into **4 categories** �
 
 ---
 
-## 📌 Table of Contents
+##  Table of Contents
 
 - [Overview](#-overview)
 - [Dataset](#-dataset)
@@ -24,20 +24,20 @@ A machine learning project that classifies fruit images into **4 categories** �
 
 ---
 
-## 🔍 Overview
+##  Overview
 
 This project tackles a **multi-class image classification** problem using classical machine learning. Images of four fruit types are loaded, resized to a uniform shape, flattened into 1D feature vectors, and fed into a Support Vector Classifier (SVC). The goal is to explore how well a traditional ML approach handles raw image data without deep learning.
 
 ---
 
-## 📦 Dataset
+##  Dataset
 
 | Class        | Training Samples |
 |--------------|-----------------|
-| 🍎 Apple       | 230             |
-| 🍒 Cherry      | 230             |
-| 🥭 Mango       | 231             |
-| 🍓 Strawberries | 230            |
+|  Apple       | 230             |
+|  Cherry      | 230             |
+|  Mango       | 231             |
+|  Strawberries | 230            |
 | **Total**    | **921**         |
 
 - **Source:** Local dataset organized in class-wise folders under `MY_data/train/`
@@ -48,7 +48,7 @@ This project tackles a **multi-class image classification** problem using classi
 
 ---
 
-## 📁 Project Structure
+##  Project Structure
 
 ```
 fruit-image-classification/
@@ -68,7 +68,7 @@ fruit-image-classification/
 
 ---
 
-## 🛠 Tech Stack
+##  Tech Stack
 
 | Library          | Purpose                            |
 |------------------|------------------------------------|
@@ -81,7 +81,7 @@ fruit-image-classification/
 
 ---
 
-## 🔬 Methodology
+##  Methodology
 
 ```
 Raw Images
@@ -119,7 +119,7 @@ Predict on test set → Evaluate with Accuracy Score
 
 ---
 
-## 📊 Results
+##  Results
 
 | Metric            | Value     |
 |-------------------|-----------|
@@ -128,11 +128,11 @@ Predict on test set → Evaluate with Accuracy Score
 | Prediction Time   | ~8 min 59 sec  |
 | Test Set Size     | ~184 images |
 
-> ⚠️ Training on raw 500×500 flattened pixels (750K features per sample) is computationally expensive. SVM scales poorly with high-dimensional dense features — see [Future Work](#-limitations--future-work) for improvement ideas.
+>  Training on raw 500×500 flattened pixels (750K features per sample) is computationally expensive. SVM scales poorly with high-dimensional dense features — see [Future Work](#-limitations--future-work) for improvement ideas.
 
 ---
 
-## 🚀 How to Run
+##  How to Run
 
 ### 1. Clone the repository
 ```bash
@@ -167,7 +167,7 @@ jupyter notebook Image_Classification_Project.ipynb
 
 ---
 
-## ⚙️ Requirements
+##  Requirements
 
 ```
 numpy
@@ -184,7 +184,7 @@ pip install numpy matplotlib seaborn scikit-learn scikit-image jupyter
 
 ---
 
-## ⚠️ Limitations & Future Work
+##  Limitations & Future Work
 
 | Limitation | Suggested Improvement |
 |---|---|
@@ -197,19 +197,19 @@ pip install numpy matplotlib seaborn scikit-learn scikit-image jupyter
 
 ---
 
-## 👤 Author
+##  Author
 
 **Mohammed Favas P**
-- 📧 [mohammedfavasp94@gmail.com](mailto:mohammedfavasp94@gmail.com)
-- 🐙 [github.com/mohammedfavas](https://github.com/mohammedfavas)
-- 💼 [linkedin.com/in/mohammedfavas](https://linkedin.com/in/mohammedfavas)
+-  [mohammedfavasp94@gmail.com](mailto:mohammedfavasp94@gmail.com)
+-  [github.com/mohammedfavas](https://github.com/mohammedfavas)
+-  [linkedin.com/in/mohammedfavas](https://linkedin.com/in/mohammedfavas)
 
 ---
 
-## 📄 License
+##  License
 
 This project is licensed under the **MIT License** — free to use, modify, and distribute with attribution.
 
 ---
 
-*If you found this project helpful, consider giving it a ⭐ on GitHub!*
+*If you found this project helpful, consider giving it a  on GitHub!*
